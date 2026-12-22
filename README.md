@@ -6,7 +6,7 @@
 
 **Data engineering workflows for ingestion, transformation, and downstream delivery**
 
-`Snowflake` · `Amazon S3` · `Python` · `PostgreSQL` · `Amazon Redshift`
+`PySpark`· `Python` · `Snowflake`· `Airflow`
 
 ---
 
@@ -45,10 +45,10 @@ flowchart LR
 | Technology | Role |
 | --- | --- |
 | **Amazon S3** | Source file storage |
+| **PySpark - Local Setup** | Source file storage |
 | **Snowflake** | Cloud data warehouse |
 | **Python** | Local development and pipeline scripting |
-| **PostgreSQL** | Downstream data target |
-| **Amazon Redshift** | Downstream analytical target |
+| **Airflow** | Downstream data target |
 | **Git** | Version control |
 
 ## 🚀 Getting started
